@@ -2,6 +2,10 @@
 //
 // 所有模块通过 build.rs 在编译时自动生成
 
+// Generated prost bindings carry protocol comments and empty-doc markers that
+// are outside this crate's control; keep Rust's own doc checks enabled.
+#![allow(clippy::empty_docs, clippy::tabs_in_doc_comments)]
+
 pub mod auth {
     include!(concat!(env!("OUT_DIR"), "/openim.auth.rs"));
 }
